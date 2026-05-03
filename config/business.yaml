@@ -1,0 +1,15 @@
+# Configuración del negocio — Generado por AgentKit en Fase 2
+# Completar con datos reales durante el onboarding
+negocio:
+  nombre: ""
+  descripcion: ""
+  horario: ""
+
+agente:
+  nombre: ""
+  tono: ""
+  casos_de_uso: []
+
+metadata:
+  creado: ""
+  version: "1.0"

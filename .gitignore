@@ -17,9 +17,10 @@ env/
 dist/
 build/
 
-# Knowledge (archivos privados del negocio)
+# Knowledge (archivos privados del negocio — excluir binarios y PDFs)
 knowledge/*
 !knowledge/.gitkeep
+!knowledge/*.md
 
 # Session state
 config/session.yaml

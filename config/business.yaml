@@ -1,15 +1,23 @@
-# Configuración del negocio — Generado por AgentKit en Fase 2
-# Completar con datos reales durante el onboarding
+# Configuración del negocio — Generado por AgentKit
 negocio:
-  nombre: ""
-  descripcion: ""
-  horario: ""
+  nombre: "Rutina Cafe"
+  descripcion: "Café moderno ubicado en el Barrio El Peñón, Cali, Colombia. Ofrece café de especialidad, repostería artesanal (viennoiserie, pastelería), brunch, bowls, schiacciatas italianas y bebidas frías y calientes. Ambiente moderno y acogedor, pet-friendly (apto para mascotas)."
+  direccion: "Calle 2 oeste # 1 - 51, Barrio El Peñón, Cali, Colombia"
+  horario:
+    lunes_miercoles: "8:00 AM – 8:00 PM"
+    jueves_viernes_sabado: "8:00 AM – 9:00 PM"
+    domingo_festivos: "9:00 AM – 8:30 PM"
+  reservas: false
+  pet_friendly: true
 
 agente:
-  nombre: ""
-  tono: ""
-  casos_de_uso: []
+  nombre: "Dani"
+  tono: "Empático y cálido"
+  casos_de_uso:
+    - "Responder preguntas frecuentes sobre el menú, precios, horarios y ubicación"
+    - "Informar que no se aceptan reservas y gestionar esa expectativa con amabilidad"
+    - "Soporte post-visita: atender comentarios, quejas o sugerencias"
 
 metadata:
-  creado: ""
+  creado: "2026-05-03"
   version: "1.0"
